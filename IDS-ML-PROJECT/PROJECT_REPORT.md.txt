@@ -1,0 +1,86 @@
+# Intrusion Detection and Prevention System (IDS/IPS) using Machine Learning
+
+## Team Members
+1. Samiksha Naik, 
+2. Sanjana Gouda, 
+3. Akshata Gunagi, 
+4. Deepashree Gunagi, 
+5. Krutika Naik,
+6. Renuka Gadiga.
+
+## 1. Introtduction
+An Intrusion Detection System (IDS) and Intrusion Prevention System (IPS) are critical components of cybersecurity used to monitor network traffic and detect malicious activities. Traditional systems rely on signature-based detection, which fails to identify new or unknown attacks.
+To overcome this limitation, Machine Learning (ML) is used to build intelligent systems that can detect both known and unknown threats by learning patterns from network data. This project focuses on developing an IDS/IPS model using ML algorithms to enhance network security.
+
+## 2. Objective
+To understand the working of IDS and IPS systems
+To design a system that detects network intrusions using ML
+To classify normal and malicious traffic accurately
+To improve detection of unknown (zero-day) attacks
+To reduce false positives in intrusion detection
+
+## 3. Tools And Technologies
+-Programming Language: Python
+-Libraries:
+-NumPy (numerical computations)
+-Pandas (data handling)
+-Scikit-learn (ML algorithms)
+-Matplotlib / Seaborn (data visualization)
+-Dataset: KDD Cup 99 / NSL-KDD dataset
+-Platform: Jupyter Notebook / Google Colab
+-Algorithms Used:
+-Decision Tree
+-Random Forest
+-Logistic Regression
+-Support Vector Machine (SVM)
+
+## 4. Implementation
+The implementation of IDS/IPS using ML involves the following steps:
+Data Collection
+Import dataset containing network traffic records
+Data Preprocessing
+Handle missing values
+Convert categorical data into numerical form
+Normalize features
+Feature Selection
+Select important features to improve model performance
+Model Training
+Train ML models using training dataset
+Model Testing
+Evaluate model using test dataset
+Prediction
+Classify traffic as Normal or Attack
+
+## 5. Working 
+1. The system monitors incoming network traffic
+2. Data is processed and passed to the ML model
+3. The model analyzes patterns and predicts whether the traffic is normal or malicious
+4. If malicious activity is detected:
+5. IDS alerts the administrator
+6. IPS blocks the suspicious activity automatically
+
+## 6. Output
+Classification results:
+Normal Traffic
+Attack Traffic
+Performance metrics:
+Accuracy
+Precision
+Recall
+Confusion Matrix
+Example Output:
+Accuracy: 95%
+Detection Rate: High
+False Positives: Low
+
+## 7. What I Learned
+- Basics of IDS and IPS systems
+-Importance of Machine Learning in cybersecurity
+-Data preprocessing techniques
+-Implementation of ML algorithms
+-Model evaluation and performance analysis
+-Real-world application of AI in network security
+
+## 8. Conclusion 
+The IDS/IPS system using Machine Learning provides a more advanced and efficient way to detect cyber threats compared to traditional methods. It can identify unknown attacks and improve network security significantly.
+This project demonstrates how ML can be integrated into cybersecurity systems to build smarter and adaptive defense mechanisms. Future improvements can include deep learning techniques and real-time deployment.
